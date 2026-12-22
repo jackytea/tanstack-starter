@@ -25,47 +25,47 @@
     "fix": "pnpm knip && oxlint --fix . && oxfmt --write ."
   },
   "dependencies": {
-    "@base-ui/react": "^1.9.0",
-    "@tanstack/react-query": "^5.105.0",
-    "@tanstack/react-router": "^1.170.46",
+    "@base-ui/react": "^1.10.0",
+    "@tanstack/react-query": "^5.108.9",
+    "@tanstack/react-router": "^1.171.0",
     "@tanstack/react-router-ssr-query": "^1.167.3",
-    "@tanstack/react-start": "^1.169.4",
-    "better-auth": "^1.7.14",
+    "@tanstack/react-start": "^1.170.1",
+    "better-auth": "^1.7.31",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "dotenv": "^17.4.2",
     "drizzle-orm": "^0.45.4",
-    "lucide-react": "^1.65.0",
+    "lucide-react": "^1.94.0",
     "pg": "^8.23.1",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "resend": "^6.37.0",
-    "tailwind-merge": "^3.7.0",
+    "resend": "^6.50.1",
+    "tailwind-merge": "^3.7.3",
     "tailwindcss-animate": "^1.0.7"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@inlang/paraglide-js": "^2.29.3",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/node": "^25.9.9",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^25.9.13",
     "@types/pg": "^8.23.1",
-    "@types/react": "^19.3.0",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "@vitejs/plugin-react": "^6.1.2",
+    "@vitejs/plugin-react": "^6.3.1",
     "drizzle-kit": "^0.31.11",
     "husky": "^9.1.7",
-    "knip": "^6.44.0",
+    "knip": "^6.57.0",
     "nitro": "3.0.260903-beta",
     "oxfmt": "^0.57.0",
-    "oxlint": "^1.90.0",
-    "oxlint-tailwindcss": "^1.17.0",
-    "tailwindcss": "^4.3.3",
+    "oxlint": "^1.99.0",
+    "oxlint-tailwindcss": "^1.17.4",
+    "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "vite": "^8.3.5"
+    "vite": "^8.4.5"
   },
   "optionalDependencies": {
-    "bufferutil": "^4.1.0"
+    "bufferutil": "^4.2.0"
   },
-  "packageManager": "pnpm@10.33.0"
+  "packageManager": "pnpm@12.30.1"
 }
